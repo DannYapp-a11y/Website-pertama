@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+ --rf-brand: #fb8d19;
+ --rf-brand-rgb: 251, 141, 25;
+ --rf-dark: #212237;
+ --rf-body: #989898;
+ --f-main: "Raleway", sans-serif;
+ --transition: all .6s cubic-bezier(.165, .84, .44, 1);
+ --shadow: 0px, 15px, 30px, rgba(0,0,0,0.1);
+}
+
+body{
+  font-family: var(--f-main);
+  color: var(--rf-body);
+  line-height: 1.8;
+}
+h1, .h2 h3, .h3 h4, .h4 h5, .h5 h6, .h6{
+  font-weight: 700;
+  color: var(--rf-dark);
+  font-family: var(--f-main);
+}
+.text-brand{
+  color:var(--rf-brand);
+}
+.navbar{
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.navbar.scrolled {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: white;
+}
+.btn-brand{
+  background-color: var(--rf-brand);
+}
+
+.section-padding{
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+.section-title{
+  max-width: 550px;
+  margin: 0 auto 60px auto;
+}
+.section-title .line{
+  width: 100px;
+  height: 2px;
+  background-color: var(--rf-brand);
+  display: inline-block;
+}
+.about-icon{
+  width: 35px;
+  height: 35px;
+  background-color: var(--rf-brand);
+  color: white;
+  font-size: 27px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.pro-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  padding: 20px;
+}
+/* Membuat semua kotak memiliki tinggi yang sama */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.About {
+    height: 100%;/* Agar kotak Programmer dan 
+    Desain Visual tingginya sama */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Menjaga tombol tetap di bawah */
+}
+
+#contact .form-control{
+  border-radius: 0;
+}
+
+#contact .form-control:focus{
+  box-shadow: none;
+  border-color: var(--rf-brand);
+}
+
+#contact input.form-control{
+  height: 40px;
+}
+
+footer {
+  background-color: var(--rf-dark);
+  padding-top: 85px;
+}  
+
+footer h4 {
+  color: white;
+}
+
+footer p,
+footer li
+footer li a {
+  color: rgba(255,255,255, 0.7);
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-top {
+  padding-bottom: 40px;
+  border-bottom: 1px rgba(255,255,255,0.2);
+}
+
+.footer-bottom {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
